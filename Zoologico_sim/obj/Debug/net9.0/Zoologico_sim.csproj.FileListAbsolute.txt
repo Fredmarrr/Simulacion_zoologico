@@ -1,0 +1,14 @@
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\bin\Debug\net9.0\Zoologico_sim.exe
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\bin\Debug\net9.0\Zoologico_sim.deps.json
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\bin\Debug\net9.0\Zoologico_sim.runtimeconfig.json
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\bin\Debug\net9.0\Zoologico_sim.dll
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\bin\Debug\net9.0\Zoologico_sim.pdb
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\Zoologico_sim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\Zoologico_sim.AssemblyInfoInputs.cache
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\Zoologico_sim.AssemblyInfo.cs
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\Zoologico_sim.csproj.CoreCompileInputs.cache
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\Zoologico_sim.dll
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\refint\Zoologico_sim.dll
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\Zoologico_sim.pdb
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\Zoologico_sim.genruntimeconfig.cache
+C:\Users\Laptop\source\repos\Zoologico_sim\Zoologico_sim\obj\Debug\net9.0\ref\Zoologico_sim.dll

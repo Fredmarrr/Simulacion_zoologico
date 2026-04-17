@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Zoologico_sim/1.0.0": {
+        "runtime": {
+          "Zoologico_sim.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Zoologico_sim/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
